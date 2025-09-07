@@ -1,0 +1,16 @@
+add "." support
+add backspace support
+unfuck desplay
+dark mode (or make dark)
+
+wants
+< 3 diget support
+history
+modes of desplay
+prantisis
+exponints
+costume text
+
+maby
+scientific notation
+
